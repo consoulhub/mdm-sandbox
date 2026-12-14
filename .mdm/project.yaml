@@ -1,0 +1,27 @@
+# MDM manifest for the sandbox project (consoulhub/spokes-mcp P-0012): a throwaway repo where a fresh
+# Codeporate on its own project server takes one directive from the phone and opens a reviewed PR.
+name: sandbox
+purpose: Throwaway sandbox for the first end-to-end run of MDM, Codeporate and Graphirm (P-0012)
+repos:
+  - consoulhub/mdm-sandbox
+host: none
+spokes:
+  type: go
+  max_parallel: 1
+budget:
+  monthly_eur: 10
+secrets:
+  - name: codeporate-read-token
+    purpose: read-only token for the private codeporate-lab/codeporate, used once to build its archive on a spoke
+    mode: test
+    reach: spoke
+  - name: codeporate-model-key
+    purpose: OpenRouter key for Codeporate's model calls, with a 5 USD credit limit
+    mode: test
+    reach: host
+    user: codeporate
+  - name: codeporate-github-token
+    purpose: token for this repository only (contents and pull requests) so Codeporate can push branches and open PRs
+    mode: test
+    reach: host
+    user: codeporate

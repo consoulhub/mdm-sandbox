@@ -1,0 +1,4 @@
+.state/
+briefs/
+__pycache__/
+*.pyc

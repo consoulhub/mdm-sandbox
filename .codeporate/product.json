@@ -1,0 +1,1 @@
+{"land": "local", "verify_argv": ["python3", "-m", "pytest", "-q"], "test_suffixes": ["_test.py"]}
