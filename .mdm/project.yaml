@@ -4,7 +4,7 @@ name: sandbox
 purpose: Throwaway sandbox for the first end-to-end run of MDM, Codeporate and Graphirm (P-0012)
 repos:
   - consoulhub/mdm-sandbox
-host: none
+host: static   # P-0015 real run (T-0088): site/ is published to Cloudflare
 spokes:
   type: go
   max_parallel: 1
